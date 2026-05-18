@@ -47,6 +47,11 @@ Trained on [PPE Kit Detection Dataset](https://www.kaggle.com/datasets/ketakicha
 
 > Place your trained `best.pt` inside the `models/` folder before running.
 
+## My Model weights
+Download `best.pt` from [GitHub Releases](https://github.com/ishanpandey15/PPE_Computer_Vision/releases/tag/v1.0)
+
+Place it in the `models/` folder before running.
+
 ## Tech Stack
 - YOLOv11 (Ultralytics)
 - OpenCV
