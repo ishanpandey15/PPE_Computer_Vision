@@ -53,3 +53,8 @@ Trained on [PPE Kit Detection Dataset](https://www.kaggle.com/datasets/ketakicha
 - Python 3.10
 - Docker
 
+## Demo
+| Video | Link |
+|---|---|
+| Training | [Google Drive](https://drive.google.com/file/d/1CkZZDcwhFS0j3LIEgnS9HLGiJn1v79ZK/view?usp=sharing)|
+| Inference Output | [Google Drive](https://drive.google.com/file/d/1M7cGgJ3YrbPC-XMFzdergW6BKjyEbDoa/view?usp=sharing)|
