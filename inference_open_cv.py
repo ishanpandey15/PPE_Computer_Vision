@@ -4,11 +4,13 @@ from ultralytics import YOLO
 from datetime import datetime
 import os
 
-MODEL_PATH = r"model\best.pt"
-VIDEO_PATH = r"Test_videos\video.mp4"
+# MODEL_PATH = r"model\best.pt"
+# VIDEO_PATH = r"Test_videos\video.mp4"
+MODEL_PATH = os.environ.get("MODEL_PATH", "models/best.pt")
+VIDEO_PATH = os.environ.get("VIDEO_PATH", "videos/input.mp4")
+HEADLESS = os.environ.get("HEADLESS", "false").lower() == "true"
 CONF = 0.3
 ALERT_COOLDOWN = 5
-HEADLESS = False
 
 PERSON_ID = 6
 NONE_ID = 5

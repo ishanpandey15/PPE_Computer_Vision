@@ -4,10 +4,10 @@ Real-time Personal Protective Equipment (PPE) detection pipeline built with YOLO
 
 ## Features
 - YOLOv11s trained on construction site PPE dataset (11 classes)
-- Real-time violation detection with cooldown-based alert system
-- Annotated output video saved automatically
+- Real-time violation detection with alert system
+- Annotated outputs
 - Dockerized for portable deployment
-- Supports video file and webcam input
+- Supports video files.
 
 ## Classes Detected
 | Class | Type |
