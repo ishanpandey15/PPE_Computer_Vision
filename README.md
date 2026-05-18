@@ -28,7 +28,7 @@ ppe-detection/
 ### Local
 ``` cmd
 pip install -r requirements.txt
-python infer.py
+python inference_open_cv.py
 ```
 
 ### Docker
